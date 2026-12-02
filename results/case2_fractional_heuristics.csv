@@ -1,0 +1,4 @@
+instance,ratio,value,weight
+"exercise table, W=100",292,292,184
+"value-first counterexample, W=10",80,60,80
+"lowest-weight counterexample, W=10",100,100,82
